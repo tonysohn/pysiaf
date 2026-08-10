@@ -38,6 +38,16 @@ oss_data = [
             }
     },
     {
+        "InstrName": "FGS",
+        "AperName": "J-FRAME",
+        "OSS_Version": "12.0",
+        "Changes": {
+                "V2Ref": (218.692, "float"),
+                "V3Ref": (172.686, "float"),
+                "V3IdlYAngle": (0.051335799, "float"),
+            }
+    },
+    {
         "InstrName": "MIRI",
         "AperName": "*",
         "OSS_Version": "8.4",
